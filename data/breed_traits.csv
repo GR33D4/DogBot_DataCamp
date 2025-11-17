@@ -1,0 +1,51 @@
+Breed,Affectionate With Family,Good With Young Children,Good With Other Dogs,Shedding Level,Coat Grooming Frequency,Drooling Level,Coat Type,Coat Length,Openness To Strangers,Playfulness Level,Watchdog/Protective Nature,Adaptability Level,Trainability Level,Energy Level,Barking Level,Mental Stimulation Needs
+Labrador Retriever,5,5,5,4,2,3,Double,Short,5,5,3,5,5,5,3,4
+Golden Retriever,5,5,4,4,3,2,Double,Medium,5,5,2,5,5,4,2,4
+German Shepherd,5,3,3,4,2,2,Double,Medium,2,4,5,3,5,5,4,5
+French Bulldog,5,4,4,3,1,5,Smooth,Short,4,4,3,5,3,2,2,3
+Bulldog,4,5,4,3,1,5,Smooth,Short,4,2,3,3,3,1,2,2
+Beagle,5,5,5,3,1,2,Smooth,Short,5,5,3,3,3,5,5,4
+Poodle,5,4,4,1,5,1,Curly,Medium,4,5,3,5,5,4,3,5
+Rottweiler,5,3,2,4,1,4,Smooth,Short,2,3,5,3,4,3,3,3
+Yorkshire Terrier,5,2,3,1,4,1,Silky,Long,3,4,4,5,3,3,4,3
+Boxer,5,5,4,3,1,4,Smooth,Short,4,5,4,4,4,5,3,4
+Dachshund,4,2,3,2,1,2,Smooth,Short,3,4,4,4,3,3,5,3
+Siberian Husky,4,3,5,5,2,1,Double,Medium,4,5,1,2,3,5,4,4
+Shih Tzu,5,4,4,2,5,3,Silky,Long,4,3,3,5,3,2,3,3
+Great Dane,4,3,3,3,1,5,Smooth,Short,3,3,4,3,3,3,2,3
+Doberman Pinscher,5,3,2,2,1,2,Smooth,Short,2,4,5,4,5,5,3,5
+Australian Shepherd,5,4,3,3,3,1,Double,Medium,3,5,4,3,5,5,3,5
+Cavalier King Charles Spaniel,5,5,5,3,3,2,Silky,Medium,5,4,2,5,4,3,3,3
+Miniature Schnauzer,5,4,3,1,3,1,Wiry,Medium,3,4,4,5,4,4,4,4
+Pembroke Welsh Corgi,5,4,3,4,2,1,Double,Medium,3,5,4,4,5,4,4,4
+Border Collie,5,3,3,3,2,1,Double,Medium,3,5,3,3,5,5,3,5
+Pomeranian,4,2,3,3,3,1,Double,Long,3,4,4,4,3,3,5,3
+Shetland Sheepdog,5,4,3,4,3,1,Double,Long,3,4,4,4,5,4,4,5
+Boston Terrier,5,5,4,3,1,3,Smooth,Short,4,5,3,5,4,3,2,3
+Havanese,5,5,4,1,3,1,Silky,Long,5,5,3,5,4,3,3,4
+Bernese Mountain Dog,5,5,3,4,2,4,Double,Long,4,3,3,3,4,3,2,3
+Cocker Spaniel,5,4,4,3,3,2,Silky,Medium,4,4,3,4,4,4,3,4
+Maltese,5,3,3,1,5,1,Silky,Long,4,4,3,5,3,2,4,3
+Pug,5,5,4,4,1,3,Smooth,Short,5,4,3,5,3,2,3,3
+Bichon Frise,5,5,4,1,4,1,Curly,Medium,5,5,2,5,4,3,3,4
+English Springer Spaniel,5,5,4,4,3,3,Wavy,Medium,4,5,3,4,5,5,3,4
+Brittany,5,4,4,3,2,1,Wavy,Medium,3,5,3,4,5,5,3,5
+Weimaraner,4,3,3,2,1,3,Smooth,Short,3,4,3,3,4,5,3,5
+Vizsla,5,4,4,1,1,2,Smooth,Short,4,5,3,4,5,5,2,5
+Akita,3,2,1,4,2,3,Double,Medium,1,3,5,2,3,4,3,4
+Alaskan Malamute,4,3,3,5,2,2,Double,Medium,4,4,3,2,3,5,4,4
+Basenji,3,2,2,2,1,1,Smooth,Short,2,4,4,3,2,4,4,4
+Bloodhound,4,5,4,3,1,5,Smooth,Short,4,3,2,3,3,3,3,3
+Cane Corso,4,2,2,2,1,4,Smooth,Short,1,3,5,3,4,4,3,4
+Chihuahua,5,2,2,2,1,1,Smooth,Short,2,4,4,5,3,3,5,3
+Dalmatian,4,3,3,4,1,2,Smooth,Short,3,5,4,3,4,5,3,4
+Irish Setter,5,4,4,3,3,1,Silky,Long,4,5,3,4,4,5,3,5
+Mastiff,4,3,3,3,1,5,Smooth,Short,3,3,5,3,3,2,2,2
+Newfoundland,5,5,4,5,3,5,Double,Long,4,3,3,3,4,3,2,3
+Papillon,4,3,3,2,2,1,Silky,Long,4,5,3,5,5,4,4,5
+Rhodesian Ridgeback,4,3,3,2,1,2,Smooth,Short,2,4,4,3,3,4,2,4
+Saint Bernard,5,5,4,4,2,5,Double,Long,4,3,4,3,3,2,3,3
+Samoyed,5,4,4,5,5,2,Double,Long,4,4,3,3,4,4,3,4
+Scottish Terrier,4,3,2,1,3,1,Wiry,Medium,2,3,5,4,3,3,4,4
+West Highland White Terrier,4,4,3,2,3,1,Wiry,Medium,4,5,4,4,4,4,4,4
+Whippet,4,4,4,2,1,1,Smooth,Short,3,4,2,4,4,4,2,3
